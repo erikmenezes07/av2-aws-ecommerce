@@ -2,7 +2,7 @@
 
 > **Disciplina:** Arquitetura de Software e Computação em Nuvem  
 > **Tema escolhido:** E-commerce (loja virtual escalável)  
-> **Equipe:** 6 integrantes (nomes a preencher)  
+> **Equipe: Erik Menezes 01848032 / Wesley Gonçalves 01849581 / Thales Tadeu 01857106 / Edilane frança 01819721 / Daniel Duarte 01847432 / Lucas de Paiva - 01812360
 > **Tipo de projeto:** Planejamento e documentação — sem implementação ou contratação de serviços AWS.
 
 ## Visão geral
